@@ -1,116 +1,158 @@
-<p align="center">
-  <img src="https://thumbs.dreamstime.com/b/robot-hand-holding-ai-ml-hologram-artificial-intelligence-machine-learning-technology-concept-robot-hand-holding-ai-ml-395865191.jpg" width="100%" height="260" style="object-fit:cover;" alt="AI and Machine Learning banner" />
-</p>
-<p align="center">
-  <a href="[https://github.com/Priyanshi-Vishwakarma22"><img src="https://komarev.com/ghpvc/?username=Priyanshi-Vishwakarma22&label=Profile%20Views&color=2c5364&style=flat"](https://tse4.mm.bing.net/th/id/OIP.B5o-od8GPW_AoKu9OopUugHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3) /></a>
-<h1 align="center">Priyanshi Vishwakarma</h1>
-<h3 align="center">Data Analyst | Machine Learning Engineer</h3>
-</p>
+# 👋 Hi, I'm Priyanshi Vishwakarma
 
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071923,50:16445B,100:0877B9&height=190&section=header&text=Priyanshi%20Vishwakarma&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Web%20Application%20Development&descAlignY=60&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:071923,50:16445B,100:0877B9\&height=190\&section=header\&text=Priyanshi%20Vishwakarma\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20Web%20Application%20Development\&descAlignY=60\&descSize=14)" width="100%"/> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Priyanshi-Vishwakarma22&label=Profile%20Views&color=0877B9&style=flat-square](https://komarev.com/ghpvc/?username=Priyanshi-Vishwakarma22\&label=Profile%20Views\&color=0877B9\&style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Role-Full%20Stack%20Developer-0877B9?style=flat-square](https://img.shields.io/badge/Role-Full%20Stack%20Developer-0877B9?style=flat-square)"/>   \<img src="[https://img.shields.io/badge/Working%20At-Futurix%20Technologies-success?style=flat-square](https://img.shields.io/badge/Working%20At-Futurix%20Technologies-success?style=flat-square)"/> \</p>
+
+\<p align="center">   \<a href="[https://github.com/Priy​​anshi-Vishwakarma22](https://github.com/Priy​​anshi-Vishwakarma22)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://linkedin.com/in/priyanshi-vishwakarma](https://linkedin.com/in/priyanshi-vishwakarma)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:vishwakarmapriy​​anshi291\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
 
 ## 💫 About Me
 
-👋 Hi, I'm **Priyanshi Vishwakarma**, a B.Tech Computer Science Engineering (AI & ML) student and aspiring **Data Analyst | Machine Learning Engineer**.
+I'm **Priyanshi Vishwakarma**, a Computer Science Engineering graduate specializing in Artificial Intelligence and Machine Learning, currently working as a **Full Stack Developer at Futurix Technologies**.
 
-I have hands-on experience in **data analytics, machine learning, and business intelligence**. I enjoy building end-to-end, data-driven projects, from cleaning raw data and exploratory analysis to predictive modeling and interactive dashboards, and turning data into **actionable business insights** through AI-driven solutions.
+I specialize in building dynamic and responsive web applications, developing frontend interfaces, integrating backend services, and managing database-driven applications.
 
-- 🎓 B.Tech CSE (AI & ML), Chhatrapati Shivaji Maharaj University, Navi Mumbai (2022 – 2026) | CGPA: 8.0
-- 📊 Currently focused on Python, SQL, Power BI and applied machine learning
-- 🌱 Always learning and building new projects
-- 📫 Open to internships and entry-level opportunities in Data Analytics / ML
+I enjoy working across the full development lifecycle, from designing user interfaces and implementing application logic to database integration, optimization and deployment.
 
-## 🛠️ Tech Stack
+- 💻 **Current Role:** Full Stack Developer at Futurix Technologies
+- ⚛️ **Frontend:** React.js, JavaScript, HTML5, CSS3
+- 🔧 **Backend & Integration:** Application logic, API integration, Supabase
+- 🗄️ **Database:** MySQL, MongoDB, Supabase, Prisma
+- 🌐 **Development:** Dynamic Web Applications, CMS Development, REST APIs
+- 🎓 **Education:** B.Tech CSE (AI & ML), Chhatrapati Shivaji Maharaj University
 
-**Programming & Databases**
+## 💼 Professional Experience
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+### Full Stack Developer | Futurix Technologies
 
-**Data Science & Machine Learning**
+**Areas of Work:**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- Developing and enhancing web application interfaces using React.js.
+- Working on Content Management System (CMS) development and optimization.
+- Implementing dynamic content management and database-driven functionality.
+- Integrating frontend components with backend services and databases.
+- Working with Supabase and Prisma for database-related operations.
+- Improving application structure, usability and maintainability.
+- Working on website functionality and performance optimization.
 
-**Data Visualization**
+## 🛠️ Technical Skills
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge&logo=python&logoColor=white)
+### Frontend Development
 
-**Backend, Tools & Deployment**
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React.js-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)"/>
+\</p>
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+### Backend Development & APIs
 
-**Core Skills:** Data Cleaning · EDA · Descriptive Statistics · Supervised & Unsupervised Learning · Regression · Classification · Model Training & Evaluation · API Integration · CI/CD · OOPs · Problem-Solving · Communication · Team Collaboration
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)"/>
+\</p>
+
+### Databases & ORM
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)"/>
+\</p>
+
+### Development Tools & Deployment
+
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)"/> \</p>
+
+### Data Analytics & Machine Learning
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\</p>
 
 ## 🚀 Featured Projects
 
-### 🛍️ [Customer Shopping Behaviour Analysis](https://github.com/Priyanshi-Vishwakarma22/Customer_Behavior_Analysis)
-`Python` `MySQL` `Power BI`
-- Analyzed **3,900+ customer transactions** to uncover behavior patterns, product preferences and revenue trends.
-- Cleaned and transformed raw data with Pandas and NumPy: handled missing values and outliers and engineered new features.
-- Built an end-to-end pipeline integrating **Python, MySQL and Power BI** for storage, retrieval and SQL-based analysis.
-- Designed an interactive **Power BI dashboard** to track KPIs and surface actionable business insights.
+### 1. Customer Shopping Behaviour Analysis
 
-### 🎬 Content-Based Movie Recommendation System
-`Python` `Scikit-learn` `NLTK` `Streamlit` `TMDB API`
-- Built a content-based recommender on the **TMDB 5000 dataset (4,800+ movies)**.
-- Preprocessed and merged metadata (genres, keywords, cast, crew, overview) with NLTK and vectorized it using CountVectorizer.
-- Used **cosine similarity** to recommend the top similar movies for any selected title.
-- Developed a Netflix-inspired **Streamlit app** with posters, ratings and YouTube trailer integration, plus favorites, search history and CSV export.
-- 🔗 [GitHub](https://github.com/Priyanshi-Vishwakarma22/YOUR-MOVIE-REPO-NAME) | [Live Demo]([https://content-based-movie-recommendtion-system.onrender.com/])
+**Tech Stack:** Python | MySQL | Power BI | Pandas | NumPy
 
-### 🏥 [Hospital Readmission Risk Prediction](https://github.com/Priyanshi-Vishwakarma22/Hospital_Readmission_Risk_Prediction)
-`Python` `Machine Learning` `Jupyter Notebook`
-- Machine learning project to predict patient readmission risk.
+- Analyzed 3,900+ customer transactions to identify purchasing patterns.
+- Performed data cleaning and exploratory data analysis.
+- Developed SQL queries for business-oriented analysis.
+- Created interactive Power BI dashboards to monitor business KPIs.
 
-### 🧩 [Mall Customer Segmentation](https://github.com/Priyanshi-Vishwakarma22/Mall_Customer_Segmentation)
-`Python` `Unsupervised Learning` `Jupyter Notebook`
-- Unsupervised ML project that segments mall customers into groups based on their behavior.
+[GitHub Repository](https://github.com/Priy​​anshi-Vishwakarma22/Customer_Behavior_Analysis)
 
-### 🌐 [Portfolio Website](https://YOUR-PORTFOLIO-LINK)
-`HTML` `CSS`
-- Personal portfolio website showcasing my projects, skills and certifications.
+### 2. House Price Prediction
 
-## 🏆 Certifications
+**Tech Stack:** Python | Machine Learning | Flask | Scikit-learn
 
-- 🥇 National Level Hackathon Certificate, S-VYASA Campus, Bengaluru
-- 📈 Data Analytics, Deloitte
-- 📊 Data Visualization with Python, IBM
-- 🗄️ SQL, HackerRank
-- 🐍 Python, IBM
+- Developed a machine learning model for house price prediction.
+- Implemented data preprocessing and feature engineering.
+- Evaluated regression models using performance metrics.
+- Built and deployed a Flask-based prediction application.
 
-## 📊 GitHub Stats
+[GitHub Repository](https://github.com/Priy​​anshi-Vishwakarma22/House_Price_Prediction) | [Live Demo](https://house-price-prediction-9gy7.onrender.com/)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priyanshi-Vishwakarma22&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshi-Vishwakarma22&layout=compact&theme=radical&hide_border=true" />
-</p>
+### 3. Hospital Readmission Risk Prediction
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Priyanshi-Vishwakarma22&theme=radical&hide_border=true" />
-</p>
+**Tech Stack:** Python | Machine Learning | Scikit-learn
 
-## 📫 Connect With Me
+- Developed a predictive model to estimate patient readmission risk.
+- Applied data preprocessing and feature engineering.
+- Evaluated classification performance using relevant ML metrics.
 
-<p align="center">
-  <a href="https://linkedin.com/in/priyanshi-vishwakarma-397b56312"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vishwakarmapriyanshi291@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
+[GitHub Repository](https://github.com/Priy​​anshi-Vishwakarma22/Hospital_Readmission_Risk_Prediction)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
-</p>
+### 4. Content-Based Movie Recommendation System
+
+**Tech Stack:** Python | Scikit-learn | NLTK | Streamlit | TMDB API
+
+- Developed a content-based recommendation system using movie metadata.
+- Applied text preprocessing and CountVectorizer.
+- Used cosine similarity to recommend similar movies.
+- Built an interactive Streamlit application with movie information and recommendations.
+
+[GitHub Repository](https://github.com/Priy​​anshi-Vishwakarma22)
+
+### 5. Mall Customer Segmentation
+
+**Tech Stack:** Python | Pandas | Scikit-learn | K-Means
+
+- Implemented unsupervised learning for customer segmentation.
+- Applied clustering techniques to identify customer groups.
+- Used the Elbow Method to evaluate cluster selection.
+
+[GitHub Repository](https://github.com/Priy​​anshi-Vishwakarma22/Mall_Customer_Segmentation)
+
+## 🏆 Certifications & Achievements
+
+- National Level Hackathon Certificate – S-VYASA Campus, Bengaluru
+- Data Analytics – Deloitte
+- Data Visualization with Python – IBM
+- SQL Basic – HackerRank
+- Python Basic – IBM
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Priyanshi-Vishwakarma22&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Priyanshi-Vishwakarma22\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshi-Vishwakarma22&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshi-Vishwakarma22\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Priyanshi-Vishwakarma22&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Priyanshi-Vishwakarma22\&theme=tokyonight\&hide_border=true)" width="90%"/> \</p>
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://linkedin.com/in/priyanshi-vishwakarma](https://linkedin.com/in/priyanshi-vishwakarma)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:vishwakarmapriy​​anshi291\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/Priy​​anshi-Vishwakarma22](https://github.com/Priy​​anshi-Vishwakarma22)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
+\<p align="center">   \<i>Building meaningful applications through technology, creativity and code. 🚀\</i> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071923,50:16445B,100:0877B9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071923,50:16445B,100:0877B9\&height=100\&section=footer)" width="100%"/>
+\</p>
